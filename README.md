@@ -126,7 +126,7 @@
 |---|---|---|
 | Certified Data Analyst | Simplilearn | [verify](https://simpli-web.app.link/e/ildKfXZYf5b) |
 | The Python Bible | Udemy | [verify](https://www.udemy.com/certificate/UC-c3bdda5a-6498-47e2-bc35-6000377ae2c5/) |
-| PHP & MySQL Training | Spoken Tutorial, IIT Bombay | [verify](https://spoken-tutorial.org/software-training/test/verify-test-certificate) | Sno:1939309DP6
+| PHP & MySQL Training | Spoken Tutorial, IIT Bombay(Sno:1939309DP6) | [verify](https://spoken-tutorial.org/software-training/test/verify-test-certificate) |
 | Relational Databases & SQL | Coursera | [verify](https://www.coursera.org/account/accomplishments/verify/SHN6KB8SFNA3) |
 | Python for Machine Learning | Udemy | [verify](https://www.udemy.com/certificate/UC-45b7bd14-be19-4e72-a526-3af97109a6c2/) |
 | Java for Android | Coursera | [verify](https://www.coursera.org/account/accomplishments/verify/U8KK9AML6YQ9) |
